@@ -2,7 +2,7 @@
 
 - **Tên nhóm**: VuTrongThang (cá nhân)
 - **Lớp**: L3-track 5
-- **Chấm chéo Checkpoint 1**: Chưa thực hiện vì làm cá nhân. Chờ giảng viên xác nhận phương án thay thế.
+- **Chấm chéo Checkpoint 1**: 
 
 ## Thành viên
 
