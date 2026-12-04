@@ -1,20 +1,111 @@
+
 {
-  "_ghi_chu": "Bộ nhận diện khởi đầu: chỉ có EMAIL và SDT dạng đơn giản. Nhóm sửa SDT và thêm CCCD, BIEN_SO, STK, THE, HO_TEN, DIA_CHI. Mỗi bộ: loai, mau (danh sách regex Python), diem (0–1), ngu_canh (từ đứng trước làm tăng điểm), loai_tru (từ đứng trước làm giảm điểm), kiem_tra (luhn | ma_tinh_cccd | bỏ trống). Ghi nguồn của mỗi bộ vào ngay-05/lab-5.md.",
+  "_ghi_chu": "Bo nhan dien PII CaseCo - Lab 5. Chi thuc hien 6 loai bat buoc.",
   "nguong": 0.5,
   "nhan_dien": [
     {
       "loai": "EMAIL",
-      "mau": ["[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"],
+      "mau": [
+        "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"
+      ],
       "diem": 0.9,
       "ngu_canh": [],
       "loai_tru": []
     },
     {
       "loai": "SDT",
-      "mau": ["\\b0\\d{9}\\b"],
+      "mau": [
+        "\\b0\\d{9}\\b",
+        "\\b0\\d{3}[ .]\\d{3}[ .]\\d{3}\\b",
+        "(?<!\\w)\\+84[ .]?\\d{3}[ .]?\\d{3}[ .]?\\d{3}(?!\\w)",
+        "(?<!\\w)\\+84[ .]?\\d{2}[ .]?\\d{3}[ .]?\\d{4}(?!\\w)"
+      ],
       "diem": 0.6,
-      "ngu_canh": ["số điện thoại", "sđt", "gọi", "liên hệ"],
+      "ngu_canh": [
+        "số điện thoại",
+        "sđt",
+        "gọi",
+        "liên hệ",
+        "điện thoại"
+      ],
+      "loai_tru": [
+        "mã chuyến",
+        "mã giao dịch",
+        "hotline"
+      ]
+    },
+    {
+      "loai": "CCCD",
+      "mau": [
+        "(?<!\\d)\\d{12}(?!\\d)"
+      ],
+      "diem": 0.55,
+      "ngu_canh": [
+        "cccd",
+        "căn cước",
+        "căn cước công dân",
+        "định danh"
+      ],
+      "loai_tru": [
+        "khiếu nại",
+        "mã giao dịch",
+        "mã đơn"
+      ],
+      "kiem_tra": "ma_tinh_cccd"
+    },
+    {
+      "loai": "BIEN_SO",
+      "mau": [
+        "\\b\\d{2}[A-Z]{1,2}\\d?[- ]\\d{3}\\.?\\d{2}\\b"
+      ],
+      "diem": 0.85,
+      "ngu_canh": [
+        "biển số",
+        "biển xe",
+        "xe"
+      ],
       "loai_tru": []
+    },
+    {
+      "loai": "STK",
+      "mau": [
+        "(?<!\\d)\\d{9,14}(?!\\d)"
+      ],
+      "diem": 0.25,
+      "ngu_canh": [
+        "stk",
+        "số tài khoản",
+        "tài khoản",
+        "ngân hàng",
+        "chuyển khoản"
+      ],
+      "them_khi_co_ngu_canh": 0.65,
+      "loai_tru": [
+        "khiếu nại",
+        "mã giao dịch",
+        "mã chuyến",
+        "cccd"
+      ]
+    },
+    {
+      "loai": "THE",
+      "mau": [
+        "(?<!\\d)\\d{16}(?!\\d)",
+        "(?<!\\d)\\d{4} \\d{4} \\d{4} \\d{4}(?!\\d)"
+      ],
+      "diem": 0.75,
+      "ngu_canh": [
+        "số thẻ",
+        "thẻ",
+        "visa",
+        "mastercard",
+        "thẻ tín dụng"
+      ],
+      "loai_tru": [
+        "mã giao dịch",
+        "mã đơn"
+      ],
+      "kiem_tra": "luhn"
     }
   ]
 }

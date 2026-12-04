@@ -1,11 +1,11 @@
 tap_du_lieu,thoi_han_thang,tinh_tu,can_cu,khi_het_han,owner,ghi_chu
-anh_cccd_tai_xe,,cuoi_nam_tao,,,,
-anh_khuon_mat_tai_xe,,cuoi_nam_tao,,,,
-chat_ho_tro,,cuoi_nam_tao,,,,
-chung_tu_thanh_toan,,cuoi_nam_tao,,,,
-chuyen_di,,cuoi_nam_tao,,,,
-diem_gps_tho,,cuoi_nam_tao,,,,
-du_lieu_gsht,,cuoi_nam_tao,,,,
-ghi_am_tong_dai,,cuoi_nam_tao,,,,
-hinh_anh_lai_xe,,cuoi_nam_tao,,,,
-log_dang_nhap,,cuoi_nam_tao,,,,
+anh_cccd_tai_xe,12,cuoi_nam_tao,Mục đích xác minh hồ sơ tài xế,XOA,Trưởng khối Vận hành,Thời hạn đề xuất; chờ Pháp chế xác nhận
+anh_khuon_mat_tai_xe,12,cuoi_nam_tao,Mục đích xác thực danh tính tài xế,XOA,Trưởng khối Vận hành,Thời hạn đề xuất; rà soát khi tài xế nghỉ
+chat_ho_tro,24,cuoi_nam_tao,Luật 19/2023/QH15 Điều 16 17 20,XOA,Trưởng khối Vận hành,Phục vụ giải quyết khiếu nại; chờ Pháp chế xác nhận
+chung_tu_thanh_toan,120,cuoi_nam_tao,NĐ 174/2016/NĐ-CP Điều 13,XOA,Giám đốc Tài chính,Chứng từ dùng trực tiếp ghi sổ; kiểm tra nghĩa vụ trước khi xóa
+chuyen_di,36,cuoi_nam_tao,NĐ 158/2024/NĐ-CP Điều 18 khoản 2 điểm c,AN_DANH,Trưởng khối Vận hành,Hết nghĩa vụ lưu hợp đồng thì chỉ giữ dữ liệu ẩn danh phục vụ thống kê
+diem_gps_tho,6,cuoi_nam_tao,Mục đích tối ưu tuyến đường và phân tích vận hành,AN_DANH,Trưởng khối Vận hành,GPS từ app không phải GSHT; chờ Pháp chế xác nhận
+du_lieu_gsht,12,cuoi_nam_tao,TT 71/2024/TT-BCA Điều 11 khoản 5,XOA,Trưởng khối Vận hành,Sàn lưu giữ của đơn vị vận tải là 12 tháng
+ghi_am_tong_dai,12,cuoi_nam_tao,Luật 19/2023/QH15 Điều 16 17 20,XOA,Trưởng khối Vận hành,Phục vụ xử lý khiếu nại; chờ Pháp chế xác nhận
+hinh_anh_lai_xe,3,cuoi_nam_tao,TT 71/2024/TT-BCA Điều 11 khoản 5,XOA,Trưởng khối Vận hành,Sàn lưu giữ của đơn vị vận tải là 3 tháng
+log_dang_nhap,12,cuoi_nam_tao,Tham chiếu NĐ 53/2022/NĐ-CP Điều 27 khoản 3,XOA,Trưởng khối Vận hành,Phục vụ điều tra sự cố; chờ Pháp chế xác nhận hiệu lực và phạm vi áp dụng
